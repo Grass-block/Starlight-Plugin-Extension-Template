@@ -1,0 +1,5 @@
+language:
+  -module-name:
+    example-1: 'Example Module #1'
+  example-1:
+    detect-death: "{#aqua}Example#1 {#gray}> {color(yellow),hover(text,You died :()}YOU DIED"

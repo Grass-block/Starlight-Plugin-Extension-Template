@@ -1,0 +1,3 @@
+config:
+  example-1:
+    detect-death: true

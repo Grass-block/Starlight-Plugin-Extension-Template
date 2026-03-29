@@ -1,0 +1,15 @@
+#identifier
+name: starlight-package-example
+version: '${version}'
+
+#api
+main: org.example.starlight_package.StarlightPackageExample
+api-version: 1.13
+folia-supported: true
+load: POSTWORLD
+depend: [ 'starlight-core' ]
+
+#description
+authors: [ "You" ]
+website: https://example.org
+prefix: Starlight-Example

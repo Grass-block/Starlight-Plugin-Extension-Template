@@ -1,0 +1,8 @@
+{
+  "build-time": "${build_time}",
+  "version": "26.4.0",
+  "api-version": 30,
+  "libraries": [
+    "com.h2database:h2:2.3.232"//dependency needed for dynamic download.
+  ]
+}
